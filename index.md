@@ -8,4 +8,5 @@ Jekyll-teemaa käyttävä sivusto
 - [Viikko 4](./viikko4/index.html)
 - [Viikko 5](./viikko5/index.html)
 - [Viikko 6](./viikko6/index.html)
+- [Viikko 6, Seuranta ja CORS](viikko6_teksti.md)
 - [Harjoitustyö]()
